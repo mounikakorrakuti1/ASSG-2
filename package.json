@@ -1,0 +1,23 @@
+{
+  "name": "assg-2",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+  "start":"node src/server.js"
+ },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mounikakorrakuti1/ASSG-2.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mounikakorrakuti1/ASSG-2/issues"
+  },
+  "homepage": "https://github.com/mounikakorrakuti1/ASSG-2#readme",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
